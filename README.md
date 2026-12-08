@@ -19,7 +19,7 @@
 - **Tools:** Git and GitHub, draw.io
 - **Design:** UX principles, wireframing, low-fidelity prototyping
 - **Also:** basic Python
-- HTML,CSS and JavaScript
+
 
 
  ## Projects 
