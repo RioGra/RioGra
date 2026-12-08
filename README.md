@@ -1,20 +1,26 @@
 # Hi, I'm Gráinne! 👋
 
 ## About Me
-- 👩‍💻 Aspiring full-stack developer sharing my learning journey in tech
-- 🌱 Learning with Code First Girls
-- 💻 Building interactive web experiences
-- 🤝 Previously worked in retail buying, e-commerce, design and product devlopment
-- 🪴 Horticulturist, obsessed with plants!
-- 🌏 Adventurous, curious and always ready to explore 🌏🚀
-- 😆 Fun fact: Can leap from planes and bridges yet somehow find escalators mysteriously challenging!
+
+- 💻 Full Stack Web Development graduate, Imperial College London (MERN stack)
+- 🌱 Earlier training with Code First Girls
+- 🛍️ 15+ years in retail buying, ecommerce, design, product development and global sourcing
+- 🪴 Qualified horticulturist, obsessed with plants
+- 🌏 Travelled to 44+ countries, always curious and ready to explore 🌏🚀
+- 🔨 Currently building: a React project and an online shopping store
+- 😆 Fun fact: I can leap from planes and bridges, yet escalators remain mysteriously challenging
+
   
 ## Tech Skills
+
+- **Front end:** HTML5, CSS3, JavaScript (ES6+), React, Vite, Bootstrap
+- **Back end:** Node.js, Express, REST APIs, JWT authentication
+- **Testing:** Vitest, React Testing Library, accessibility testing with Lighthouse
+- **Tools:** Git and GitHub, draw.io
+- **Design:** UX principles, wireframing, low-fidelity prototyping
+- **Also:** basic Python
 - HTML,CSS and JavaScript
-- Currently expanding my front-end development toolkit
-- Basic Python knowledge; eager to deepen expertise in server-side technologies
-- Wireframing and Low-Fidelity Prototyping; Design Tools: draw.io
-- User Experience (UX) Design Principals
+
 
  ## Projects 
 🔗[Interactive web development debut](https://github.com/RioGra/interactive-webdev-debut/blob/04e18301d35cde2de5d3bf3bd66a67c4a847e965/README.md)
