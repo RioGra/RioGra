@@ -8,7 +8,6 @@
 - 🪴 Qualified horticulturist, obsessed with plants
 - 🌏 Travelled to 44+ countries, always curious and ready to explore 🌏🚀
 - 🔨 Currently building: a React project and an online shopping store
-- 😆 Fun fact: I can leap from planes and bridges, yet escalators remain mysteriously challenging
 
   
 ## Tech Skills
